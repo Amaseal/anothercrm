@@ -35,6 +35,7 @@
 	import { cn } from '$lib/utils.js';
 	import { isAdmin } from '$lib/stores/user';
 	import Copy from '@lucide/svelte/icons/copy';
+	import InvoiceReport from '$lib/components/invoice-report.svelte';
 
 	let importing = $state(false);
 	let fileInput: HTMLInputElement;
@@ -293,6 +294,8 @@
 					<FileSpreadsheet /> {m['invoices.import_button']()}
 				{/if}
 			</Button>
+
+			<InvoiceReport />
 
 			<!-- Export PDF button + date-range dialog -->
 			<Dialog.Root bind:open={exportDialogOpen}>
