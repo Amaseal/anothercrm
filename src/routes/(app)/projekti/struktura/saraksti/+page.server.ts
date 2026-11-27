@@ -61,7 +61,8 @@ export const actions: Actions = {
 				.values({
 					sortOrder: nextSortOrder,
 					groupId: groupId,
-					color: color
+					color: color,
+					hideFromDashboardDueTasks: formData.get('hideFromDashboardDueTasks') === 'on'
 				})
 				.returning();
 

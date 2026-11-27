@@ -3,6 +3,7 @@
 
 	import { Button } from '$lib/components/ui/button';
 	import { Input } from '$lib/components/ui/input';
+	import { Switch } from '$lib/components/ui/switch';
 	import Plus from '@lucide/svelte/icons/plus';
 	import * as Select from '$lib/components/ui/select/index.js';
 	import * as Card from '$lib/components/ui/card/index.js';
@@ -70,6 +71,14 @@
 								{/each}
 							</Select.Content>
 						</Select.Root>
+						<div class="mb-4 flex items-center gap-2">
+							<Switch
+								id="hide-dashboard-due-tasks"
+								name="hideFromDashboardDueTasks"
+								checked={data.tab?.hideFromDashboardDueTasks ?? false}
+							/>
+							<Label for="hide-dashboard-due-tasks">{m['tabs.hide_dashboard_due_tasks']()}</Label>
+						</div>
 						<div class="nav">
 							<Button type="submit" variant="outline"><Plus /> {m['components.save']()}</Button>
 						</div>

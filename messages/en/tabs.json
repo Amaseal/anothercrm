@@ -11,6 +11,7 @@
 		"delete": "Delete",
 		"edit": "Edit",
 		"color": "Color",
-		"group": "Group"
+		"group": "Group",
+		"hide_dashboard_due_tasks": "Hide from dashboard due tasks (for everyone)"
 	}
 }

@@ -11,6 +11,7 @@
 		"delete": "Dzēst",
 		"edit": "Rediģēt",
 		"color": "Krāsa",
-		"group": "Grupa"
+		"group": "Grupa",
+		"hide_dashboard_due_tasks": "Nerādīt sākumlapas termiņu uzdevumos (visiem)"
 	}
 }

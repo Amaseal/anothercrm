@@ -503,6 +503,7 @@ export const tab = pgTable(
 		userId: text('user_id').references(() => user.id, { onDelete: 'cascade' }), // CASCADE: Deleting user removes their personal tabs (nullable for shared tabs)
 		sortOrder: integer('sort_order').notNull().default(0), // Display order within the group
 		color: text('color').notNull().default('#FFFFFF'), // Visual color coding for the tab
+		hideFromDashboardDueTasks: boolean('hide_from_dashboard_due_tasks').notNull().default(false),
 		...timestamps // Includes created_at and updated_at
 	},
 	(table) => [

@@ -1,0 +1,1 @@
+ALTER TABLE "tabs" ADD COLUMN "hide_from_dashboard_due_tasks" boolean DEFAULT false NOT NULL;

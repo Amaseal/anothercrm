@@ -300,6 +300,7 @@ export const load: PageServerLoad = async ({ locals, url, cookies }) => {
 								)
 						)
 					),
+					or(isNull(tab.id), eq(tab.hideFromDashboardDueTasks, false)),
 					or(isNull(tab.groupId), notInArray(tab.groupId, allHiddenGroups))
 				)
 			)

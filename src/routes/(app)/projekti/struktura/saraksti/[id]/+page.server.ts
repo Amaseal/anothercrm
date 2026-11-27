@@ -73,7 +73,8 @@ export const actions: Actions = {
 
 				.set({
 					groupId: groupId,
-					color: color
+					color: color,
+					hideFromDashboardDueTasks: formData.get('hideFromDashboardDueTasks') === 'on'
 				})
 				.where(eq(tab.id, tabId));
 
