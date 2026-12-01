@@ -14,7 +14,7 @@
 
 	let rawValue = $state('');
 	let inputValue = $state('');
-	let inputRef = $state<HTMLInputElement>();
+	let inputRef = $state<HTMLInputElement | null>(null);
 
 	// Get currency symbol from locale/currency
 	function getCurrencySymbol(locale: string, currency: string) {
